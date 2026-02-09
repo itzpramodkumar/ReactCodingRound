@@ -14,6 +14,11 @@ import ConditionalRendering from '../component/ConditionalRendering.jsx'
 import Parent from '../component/Parent.jsx'
 import Child2 from '../component/Child2.jsx'
 import Parent2 from '../component/Parent2.jsx'
+import Todo2 from '../component/Todo2.jsx'
+import Filter from '../component/Filter.jsx'
+import ApiFetch from '../component/ApiFetch.jsx'
+import ApiAxios from '../component/ApiAxios.jsx'
+import CardPractice from '../component/CardPractice.jsx'
 
 const AppRoutes = () => {
   return (
@@ -34,6 +39,11 @@ const AppRoutes = () => {
             <Route path='/props' element={<Parent/>}/>
             <Route path='/child2' element={<Child2/>}/>
             <Route path='/parent2' element={<Parent2/>}/>
+            <Route path='/todo2' element={<Todo2/>}/>
+            <Route path='/api' element={<ApiFetch/>}/>
+            <Route path='/filter' element={<Filter/>}/>
+            <Route path='/axios' element={<ApiAxios/>}/>
+            <Route path='card' element={<CardPractice/>}/>
         </Routes>
       
     </div>
